@@ -26,7 +26,7 @@
      "profile-akpe.html": {
        name: "Akpe Samuel",
        role: "Frontend Engineer",
-       image: "images/team-images/rayflix.png",
+       image: "images/team-images/akpe-samuel-headshot.png",
        bio: "Akpe Samuel builds accessible, responsive, and user-friendly digital experiences with modern web standards and a strong commitment to social impact."
      },
      "profile-okechukwu.html": {
